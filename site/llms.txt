@@ -1,0 +1,47 @@
+# Kyeol (결)
+
+> Kyeol is an indie game studio in Seoul, Korea. Its mobile game "Magical Girl Is Broke: Idle TD" (Korean title: 은퇴한 마법소녀는 돈이 부족해) is a free anime pixel idle tower defense RPG for Android.
+
+## Magical Girl Is Broke: Idle TD
+Magical Girl Is Broke is an anime pixel idle tower defense RPG. Collect 50 magical girls through gacha Scouts, deploy them on the board and the battle runs itself — your office keeps earning offline, even while the game is closed. A casual AFK game you can play with one hand.
+
+- Google Play: https://play.google.com/store/apps/details?id=com.kyeol.riftseal
+- Package: com.kyeol.riftseal
+- Genre: idle tower defense, gacha collection RPG, pixel art, anime style, AFK, offline single-player
+- Price: free to play, optional in-app purchases (including random items), no forced ads
+- Former title: Rift Seal! Magical Girls (균열봉인! 마법소녀)
+
+### FAQ
+- **What is Magical Girl Is Broke?** Magical Girl Is Broke is an anime pixel idle tower defense RPG. Collect 50 magical girls through gacha Scouts, deploy them on the board and the battle runs itself — your office keeps earning offline, even while the game is closed. A casual AFK game you can play with one hand.
+- **Is it free? Are there forced ads?** It is free to play, with optional in-app purchases that include random items. There are no forced ads; you only watch one when you want the reward.
+- **Can I play offline?** Yes. It is a single-player game, so battles and growth run offline and funds pile up even while the game is closed. Rankings, ad rewards, purchases and cloud save need an internet connection.
+- **What do I get at the start?** 1,500 Gems and 60 Scout Tickets on your first login, which adds up to 80 Scouts.
+- **When is a Legend guaranteed?** A Legend is guaranteed within 100 Pick-up Scouts, and the pick-up girl within 200 at most. All rates are listed in the game under [Shop › Scout › Rates].
+- **Is it on iPhone?** Not at the moment. It is available on Android through Google Play.
+
+## 은퇴한 마법소녀는 돈이 부족해
+은퇴한 마법소녀는 돈이 부족해는 도트 그래픽의 방치형 타워디펜스 수집형 RPG입니다. 마법소녀 50명을 스카우트(가챠)로 모아 판에 배치하면 전투는 자동으로 진행되고, 게임을 꺼 둬도 오프라인 수익이 쌓입니다. 한 손으로 즐기는 가벼운 방치 게임.
+
+### 자주 묻는 질문
+- **어떤 게임인가요?** 은퇴한 마법소녀는 돈이 부족해는 도트 그래픽의 방치형 타워디펜스 수집형 RPG입니다. 마법소녀 50명을 스카우트(가챠)로 모아 판에 배치하면 전투는 자동으로 진행되고, 게임을 꺼 둬도 오프라인 수익이 쌓입니다. 한 손으로 즐기는 가벼운 방치 게임.
+- **무료인가요? 광고를 꼭 봐야 하나요?** 무료로 받아서 끝까지 할 수 있습니다. 일부 유료 아이템(확률형 아이템 포함)을 팔지만 강제 광고는 없고, 추가 보상을 원할 때만 직접 눌러 봅니다.
+- **인터넷 없이도 되나요?** 네. 혼자 하는 게임이라 오프라인에서도 전투와 성장이 진행되고, 게임을 꺼 둬도 생활비가 쌓입니다. 순위·광고 보상·결제·클라우드 저장에는 인터넷이 필요합니다.
+- **시작하면 무엇을 받나요?** 첫 접속에 보석 1,500개와 스카우트권 60장, 합쳐서 스카우트 80회를 받습니다.
+- **전설은 언제 확정되나요?** 픽업 스카우트 100회 안에 전설이, 최대 200회 안에 픽업 소녀가 확정됩니다. 모든 확률은 게임 안 [상점 › 스카우트 › 확률 정보]에 공개합니다.
+- **아이폰에서도 할 수 있나요?** 지금은 안드로이드(Google Play)에서만 할 수 있습니다.
+
+## Game pages by language
+- [은퇴한 마법소녀는 돈이 부족해: 방치형 타워디펜스](https://kyeol.win/riftseal/): 한국어
+- [Magical Girl Is Broke: Idle TD](https://kyeol.win/riftseal/en/): English
+- [Gadis Sihir Bokek: Idle TD](https://kyeol.win/riftseal/id/): Bahasa Indonesia
+- [引退した魔法少女はお金が足りない：放置タワーディフェンス](https://kyeol.win/riftseal/ja/): 日本語
+- [退休魔法少女缺錢中：放置塔防](https://kyeol.win/riftseal/zh-tw/): 繁體中文
+- [退休魔法少女缺钱中：放置塔防](https://kyeol.win/riftseal/zh-cn/): 简体中文
+- [Chica Mágica Quebrada: Idle TD](https://kyeol.win/riftseal/es/): Español
+- [Garota Mágica Falida: Idle TD](https://kyeol.win/riftseal/pt/): Português
+
+## Other
+- [Studio home](https://kyeol.win/): 결(Kyeol) 소개와 소식
+- [도파민 스미스](https://kyeol.win/dopamine-smith/): 개발 중인 대장장이 방치형 RPG
+- [Support](https://kyeol.win/support/): support@kyeol.win
+- [Privacy policy](https://kyeol.win/riftseal/privacy/)
