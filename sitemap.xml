@@ -1,12 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://kyeol.win/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/riftseal/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/dopamine-smith/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/support/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/riftseal/privacy/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://kyeol.win/riftseal/delete/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://kyeol.win/privacy/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/terms/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://kyeol.win/youth/</loc><lastmod>2026-10-13</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://kyeol.win/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/riftseal/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/en/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/id/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/ja/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/zh-tw/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/zh-cn/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/es/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/riftseal/pt/</loc><lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kyeol.win/riftseal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kyeol.win/riftseal/en/"/>
+    <xhtml:link rel="alternate" hreflang="id" href="https://kyeol.win/riftseal/id/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kyeol.win/riftseal/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kyeol.win/riftseal/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://kyeol.win/riftseal/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kyeol.win/riftseal/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://kyeol.win/riftseal/pt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kyeol.win/riftseal/en/"/>
+  </url>
+  <url><loc>https://kyeol.win/dopamine-smith/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/support/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/riftseal/privacy/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/riftseal/delete/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/privacy/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/terms/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://kyeol.win/youth/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
