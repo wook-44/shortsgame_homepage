@@ -9,6 +9,7 @@ tools/pages/*.html (본문) + 공통 헤더·푸터 → site/ 아래 정적 HTML
 import html, pathlib, re
 
 import game_pages
+import guides
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "tools" / "pages"
@@ -152,6 +153,8 @@ def main():
         write(*parse(p.read_text(encoding="utf-8")))
     for k in game_pages.LANGS:
         write(*game_pages.page(k, SITE["url"]))
+    for meta, body in guides.pages(SITE["url"]):
+        write(meta, body)
     (OUT / "sitemap.xml").write_text(game_pages.sitemap(SITE["url"]), encoding="utf-8")
     (OUT / "llms.txt").write_text(game_pages.llms(SITE["url"]), encoding="utf-8")
     print("✓ site/sitemap.xml · site/llms.txt")

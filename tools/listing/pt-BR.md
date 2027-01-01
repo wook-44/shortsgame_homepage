@@ -9,7 +9,7 @@ Tower defense idle de anime em pixel! Recrute 50 garotas mágicas e ganhe offlin
 ## Descrição completa (máx. 4.000)
 Garota Mágica Falida é um RPG idle de tower defense com visual anime em pixel art. Recrute 50 garotas mágicas no gacha, posicione no tabuleiro e a batalha roda sozinha: o escritório continua lucrando offline, mesmo com o jogo fechado. Um jogo AFK casual para jogar com uma mão só.
 
-★ 80 recrutamentos de presente · 115 Tickets Destaque com presença e jornada inicial ★
+★ 80 recrutamentos de presente · 115 recrutamentos destaque com presença e jornada inicial ★
 ★ Sem anúncios forçados · a grana se acumula mesmo com o jogo fechado ★
 
 Há 10 anos, Hanbyeol, a lendária garota mágica, selou a noite em que o céu se partiu.
@@ -19,9 +19,9 @@ No dia em que o céu se abre de novo, chega da Agência das Garotas Mágicas da 
 Você assume como Gerente do escritório no lugar da Presidente, que não sabe lidar com dinheiro.
 
 ■ Um começo generoso
-· Primeiro acesso: 1.500 gemas + 60 Tickets de Recrutamento = 80 recrutamentos
+· Primeiro acesso: 1.500 gemas + 60 recrutamentos = 80 recrutamentos
 · Último dia da presença de 7 dias: traje limitado "Casaco Floco de Neve"
-· Complete a jornada inicial de 14 dias e ganhe 100 Tickets Destaque — chegue de graça a uma Lenda garantida (100 recrutamentos destaque)
+· Complete a jornada inicial de 14 dias e ganhe 100 recrutamentos destaque — chegue de graça a uma Lenda garantida
 · Até 23 recrutamentos grátis por dia (3 do presente grátis + 10 por anúncio × 2)
 
 ■ Grana que cresce sozinha

@@ -5,6 +5,8 @@
 """
 import datetime, html, json, pathlib, re, subprocess
 
+import guides
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PKG = "com.kyeol.riftseal"
 PLAY = f"https://play.google.com/store/apps/details?id={PKG}"
@@ -27,14 +29,14 @@ T = {
   short="은퇴한 마법소녀는 돈이 부족해", title="은퇴한 마법소녀는 돈이 부족해 — 방치형 타워디펜스 수집형 RPG",
   desc="마법소녀 50명을 모으는 도트 방치형 타워디펜스 RPG. 놓기만 하면 자동 전투, 꺼 둬도 오프라인 수익. 시작 선물 스카우트 80회, 강제 광고 없음. Google Play 무료.",
   facts=["마법소녀 50명", "인사카드 333장", "300스테이지", "마물·보스 126종", "8개 언어"],
-  get="Google Play에서 받기", sub="무료 다운로드", about="게임 소개", note="안드로이드 전용입니다. 나라별로 순서대로 열립니다.",
+  get="Google Play에서 받기", sub="무료 다운로드", about="게임 소개", note="안드로이드 전용입니다.",
   shots="게임 화면", feat="이런 게임이에요", faq="자주 묻는 질문", info="게임 정보", zoom="눌러서 크게 볼 수 있습니다.",
   alt=["방치형 타워디펜스 자동 전투 화면", "시작 선물 스카우트 80회 연출", "꺼 둬도 쌓이는 오프라인 생활비", "마법소녀 50명 편성과 소속 시너지", "매일 하는 일일 알바", "도트 스토리 사무소 일지"],
   spec=[("장르", "방치형 타워디펜스 · 수집형 RPG"), ("플랫폼", "Android (Google Play)"), ("가격", "무료 · 인앱 구매 있음"), ("개발 · 서비스", "결 (Kyeol)"), ("지원 언어", ALL), ("플레이 방식", "싱글 플레이 · 오프라인 진행"), ("광고", "보상형 광고만 (선택 시청)"), ("옛 이름", "균열봉인! 마법소녀")],
   q=[("어떤 게임인가요?", None),
      ("무료인가요? 광고를 꼭 봐야 하나요?", "무료로 받아서 끝까지 할 수 있습니다. 일부 유료 아이템(확률형 아이템 포함)을 팔지만 강제 광고는 없고, 추가 보상을 원할 때만 직접 눌러 봅니다."),
      ("인터넷 없이도 되나요?", "네. 혼자 하는 게임이라 오프라인에서도 전투와 성장이 진행되고, 게임을 꺼 둬도 생활비가 쌓입니다. 순위·광고 보상·결제·클라우드 저장에는 인터넷이 필요합니다."),
-     ("시작하면 무엇을 받나요?", "첫 접속에 보석 1,500개와 스카우트권 60장, 합쳐서 스카우트 80회를 받습니다."),
+     ("시작하면 무엇을 받나요?", "첫 접속에 보석 1,500개와 스카우트 60회분을 받습니다. 보석까지 쓰면 모두 80회입니다."),
      ("전설은 언제 확정되나요?", "픽업 스카우트 100회 안에 전설이, 최대 200회 안에 픽업 소녀가 확정됩니다. 모든 확률은 게임 안 [상점 › 스카우트 › 확률 정보]에 공개합니다."),
      ("아이폰에서도 할 수 있나요?", "지금은 안드로이드(Google Play)에서만 할 수 있습니다.")],
   docs=[("/riftseal/privacy/", "개인정보처리방침"), ("/riftseal/delete/", "계정·데이터 삭제 요청"), ("/support/", "고객지원")]),
@@ -42,7 +44,7 @@ T = {
   short="Magical Girl Is Broke", title="Magical Girl Is Broke: Idle TD — Anime Pixel Idle Tower Defense RPG",
   desc="Free anime pixel idle tower defense RPG for Android. Collect 50 magical girls, auto battle, and earn offline. 80 free Scouts at the start, no forced ads.",
   facts=["50 magical girls", "333 Staff Cards", "300 stages", "126 monsters & bosses", "8 languages"],
-  get="Get it on Google Play", sub="Free download", about="About the game", note="Android only. Opening country by country.",
+  get="Get it on Google Play", sub="Free download", about="About the game", note="Android only.",
   shots="Screenshots", feat="What kind of game is it?", faq="FAQ", info="Game info", zoom="Tap to enlarge.",
   alt=["Idle tower defense auto battle", "80 free Scouts at the start", "Offline earnings while the game is closed", "50 magical girls and team synergy", "Daily gigs", "Pixel story: the Office Log"],
   spec=[("Genre", "Idle tower defense · Collection RPG"), ("Platform", "Android (Google Play)"), ("Price", "Free · in-app purchases"), ("Developer", "Kyeol (Korea)"), ("Languages", ALL), ("Mode", "Single-player · offline"), ("Ads", "Optional rewarded ads only"), ("Former title", "Rift Seal! Magical Girls")],
@@ -57,7 +59,7 @@ T = {
   short="Gadis Sihir Bokek", title="Gadis Sihir Bokek: Idle TD — Game Idle Tower Defense Anime Pixel",
   desc="Game idle tower defense anime pixel gratis di Android. Kumpulkan 50 gadis sihir, auto battle, dan cuan tetap masuk saat offline. 80x gacha gratis di awal, tanpa iklan paksa.",
   facts=["50 gadis sihir", "333 Kartu Staf", "300 stage", "126 monster & bos", "8 bahasa"],
-  get="Download di Google Play", sub="Gratis", about="Tentang game", note="Khusus Android. Dibuka bertahap per negara.",
+  get="Download di Google Play", sub="Gratis", about="Tentang game", note="Khusus Android.",
   shots="Tampilan game", feat="Game seperti apa ini?", faq="Pertanyaan umum", info="Info game", zoom="Ketuk untuk memperbesar.",
   alt=["Auto battle idle tower defense", "80x Rekrut gratis di awal", "Dana masuk saat offline", "50 gadis sihir dan sinergi tim", "Kerja Harian", "Cerita pixel: Jurnal Kantor"],
   spec=[("Genre", "Idle tower defense · RPG koleksi"), ("Platform", "Android (Google Play)"), ("Harga", "Gratis · ada pembelian dalam aplikasi"), ("Pengembang", "Kyeol (Korea)"), ("Bahasa", ALL), ("Mode", "Single-player · offline"), ("Iklan", "Hanya iklan berhadiah, opsional"), ("Nama lama", "Rift Seal! Magical Girls")],
@@ -72,7 +74,7 @@ T = {
   short="引退した魔法少女はお金が足りない", title="引退した魔法少女はお金が足りない — 放置系タワーディフェンスRPG",
   desc="魔法少女50人を集めるドット絵の放置系タワーディフェンスRPG。配置するだけのオートバトル、閉じていても貯まるオフライン報酬。スタート特典スカウト80回、強制広告なし。Android無料。",
   facts=["魔法少女50人", "人事カード333枚", "300ステージ", "魔物・ボス126種", "8言語"],
-  get="Google Playで入手", sub="無料ダウンロード", about="ゲーム紹介", note="Android専用です。国ごとに順次公開します。",
+  get="Google Playで入手", sub="無料ダウンロード", about="ゲーム紹介", note="Android専用です。",
   shots="ゲーム画面", feat="こんなゲームです", faq="よくある質問", info="ゲーム情報", zoom="タップで拡大できます。",
   alt=["放置タワーディフェンスのオートバトル", "スタート特典スカウト80回", "閉じていても貯まるオフライン報酬", "魔法少女50人と所属シナジー", "デイリーバイト", "ドットストーリーの事務所日誌"],
   spec=[("ジャンル", "放置系タワーディフェンス・収集RPG"), ("対応機種", "Android (Google Play)"), ("価格", "無料・アプリ内課金あり"), ("開発・運営", "Kyeol（韓国）"), ("対応言語", ALL), ("プレイ形式", "シングルプレイ・オフライン"), ("広告", "任意の報酬型広告のみ"), ("旧タイトル", "Rift Seal! Magical Girls")],
@@ -87,7 +89,7 @@ T = {
   short="退休魔法少女缺錢中", title="退休魔法少女缺錢中：放置塔防 — 像素風抽卡收集RPG",
   desc="收集50位魔法少女的像素放置塔防RPG。布陣就自動戰鬥，關掉遊戲也有離線收益。開局送招募80次，無強制廣告。Android 免費下載。",
   facts=["魔法少女50位", "人事卡333張", "300個關卡", "魔物・首領126種", "8種語言"],
-  get="前往 Google Play 下載", sub="免費下載", about="遊戲介紹", note="目前僅支援 Android，各國陸續開放。",
+  get="前往 Google Play 下載", sub="免費下載", about="遊戲介紹", note="目前僅支援 Android。",
   shots="遊戲畫面", feat="這是什麼樣的遊戲", faq="常見問題", info="遊戲資訊", zoom="點一下可放大。",
   alt=["放置塔防自動戰鬥畫面", "開局送招募80次", "關掉遊戲也有離線收益", "50位魔法少女與團體加成", "每日打工", "像素故事事務所日誌"],
   spec=[("類型", "放置塔防・收集RPG"), ("平台", "Android (Google Play)"), ("價格", "免費・含應用程式內購"), ("開發・營運", "Kyeol（韓國）"), ("支援語言", ALL), ("遊玩方式", "單機・可離線"), ("廣告", "僅有自選的獎勵廣告"), ("舊名稱", "Rift Seal! Magical Girls")],
@@ -102,7 +104,7 @@ T = {
   short="退休魔法少女缺钱中", title="退休魔法少女缺钱中：放置塔防 — 像素风抽卡收集RPG",
   desc="收集50位魔法少女的像素放置塔防RPG。布阵就自动战斗，关掉游戏也有离线收益。开局送招募80次，无强制广告。Android 免费下载。",
   facts=["魔法少女50位", "人事卡333张", "300个关卡", "魔物・BOSS126种", "8种语言"],
-  get="前往 Google Play 下载", sub="免费下载", about="游戏介绍", note="目前仅支持 Android，各国家和地区陆续开放。",
+  get="前往 Google Play 下载", sub="免费下载", about="游戏介绍", note="目前仅支持 Android。",
   shots="游戏画面", feat="这是什么样的游戏", faq="常见问题", info="游戏信息", zoom="点一下可放大。",
   alt=["放置塔防自动战斗画面", "开局送招募80次", "关掉游戏也有离线收益", "50位魔法少女与小队加成", "每日打工", "像素故事事务所日志"],
   spec=[("类型", "放置塔防・收集RPG"), ("平台", "Android (Google Play)"), ("价格", "免费・含应用内购买"), ("开发・运营", "Kyeol（韩国）"), ("支持语言", ALL), ("游玩方式", "单机・可离线"), ("广告", "仅有自选的奖励广告"), ("旧名称", "Rift Seal! Magical Girls")],
@@ -117,7 +119,7 @@ T = {
   short="Chica Mágica Quebrada", title="Chica Mágica Quebrada: Idle TD — RPG idle de tower defense anime en pixel",
   desc="RPG idle de tower defense anime en pixel art, gratis en Android. Recluta 50 chicas mágicas, batalla automática y ganancias offline. 80 reclutamientos gratis al empezar, sin anuncios forzados.",
   facts=["50 chicas mágicas", "333 fichas", "300 etapas", "126 monstruos y jefes", "8 idiomas"],
-  get="Descárgalo en Google Play", sub="Gratis", about="Sobre el juego", note="Solo para Android. Se abre país por país.",
+  get="Descárgalo en Google Play", sub="Gratis", about="Sobre el juego", note="Solo para Android.",
   shots="Capturas", feat="¿Qué tipo de juego es?", faq="Preguntas frecuentes", info="Información del juego", zoom="Toca para ampliar.",
   alt=["Batalla automática de tower defense idle", "80 reclutamientos gratis al empezar", "Ganancias offline con el juego cerrado", "50 chicas mágicas y sinergia de equipo", "Trabajos diarios", "Historia en pixel art: la Bitácora de la Oficina"],
   spec=[("Género", "Tower defense idle · RPG de colección"), ("Plataforma", "Android (Google Play)"), ("Precio", "Gratis · compras en la app"), ("Desarrollador", "Kyeol (Corea)"), ("Idiomas", ALL), ("Modo", "Un jugador · sin conexión"), ("Anuncios", "Solo con recompensa y opcionales"), ("Nombre anterior", "Rift Seal! Magical Girls")],
@@ -132,7 +134,7 @@ T = {
   short="Garota Mágica Falida", title="Garota Mágica Falida: Idle TD — RPG idle de tower defense anime em pixel",
   desc="RPG idle de tower defense anime em pixel art, grátis no Android. Recrute 50 garotas mágicas, batalha automática e ganhos offline. 80 recrutamentos grátis no início, sem anúncios forçados.",
   facts=["50 garotas mágicas", "333 fichas", "300 fases", "126 monstros e chefes", "8 idiomas"],
-  get="Baixar no Google Play", sub="Grátis", about="Sobre o jogo", note="Só para Android. Lançamento país por país.",
+  get="Baixar no Google Play", sub="Grátis", about="Sobre o jogo", note="Só para Android.",
   shots="Imagens do jogo", feat="Que tipo de jogo é?", faq="Perguntas frequentes", info="Informações do jogo", zoom="Toque para ampliar.",
   alt=["Batalha automática de tower defense idle", "80 recrutamentos grátis no início", "Ganhos offline com o jogo fechado", "50 garotas mágicas e sinergia de equipe", "Bicos Diários", "História em pixel art: o Diário do Escritório"],
   spec=[("Gênero", "Tower defense idle · RPG de coleção"), ("Plataforma", "Android (Google Play)"), ("Preço", "Grátis · compras no app"), ("Desenvolvedor", "Kyeol (Coreia)"), ("Idiomas", ALL), ("Modo", "Um jogador · offline"), ("Anúncios", "Só com recompensa e opcionais"), ("Nome anterior", "Rift Seal! Magical Girls")],
@@ -191,7 +193,12 @@ def page(k, site):
          "email": "support@kyeol.win", "sameAs": ["https://www.youtube.com/@kyeolgames"]},
         {"@type": "FAQPage", "inLanguage": lang, "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}]}
-    extra = (alternates(site) + f'\n<meta property="og:locale" content="{loc}">\n<script type="application/ld+json">'
+    if k == "ko":
+        ld["@graph"].append(guides.VIDEO_LD)
+    video = (f'<section class="sec" style="padding-top:0"><div class="wrap rv">{guides.VIDEO}</div></section>\n' if k == "ko" else "")
+    guide = ("" if k != "ko" else '<section class="sec" id="guide" style="padding-top:40px"><div class="wrap"><div class="sec-hd rv"><div><span class="eyebrow">Guide</span><h2 class="h-lg" style="margin-top:14px">공략과 도감</h2></div></div><div class="gd" style="max-width:none"><ul class="hub g2 rv">'
+             + "".join(f'<li><a href="{u}"><strong>{E(n)}</strong><span>{E(d)}</span></a></li>' for u, n, d in guides.links()[1:7]) + '</ul><p class="more rv">' + "".join(f'<a href="{u}">{E(n)}</a>' for u, n, _ in guides.links()[:1] + guides.links()[7:]) + "</p></div></div></section>\n")
+    extra = ((guides.CSS + "\n" if k == "ko" else "") + alternates(site) + f'\n<meta property="og:locale" content="{loc}">\n<script type="application/ld+json">'
              + json.dumps(ld, ensure_ascii=False).replace("</", "<\\/") + "</script>")
     meta = dict(title=f'{t["title"]} | 결 Kyeol', desc=t["desc"], path=path, og=f"/img/og-mg-{f}.jpg", theme_color="#1b1430",
                 head=extra, lang=lang, nav="/#games", body="t-rift", out=path.strip("/") + "/index.html")
@@ -221,7 +228,7 @@ def page(k, site):
   </div>
 </section>
 
-<section class="sec" style="padding-top:40px">
+{video}<section class="sec" style="padding-top:40px">
   <div class="wrap">
     <div class="sec-hd rv"><div><span class="eyebrow">Screenshots</span><h2 class="h-lg" style="margin-top:14px">{E(t['shots'])}</h2></div>
       <p class="lead" style="margin:0;max-width:360px">{E(t['zoom'])}</p></div>
@@ -241,7 +248,7 @@ def page(k, site):
   </div>
 </section>
 
-<section class="sec" id="faq" style="padding-top:40px">
+{guide}<section class="sec" id="faq" style="padding-top:40px">
   <div class="wrap">
     <div class="sec-hd rv"><div><span class="eyebrow">FAQ</span><h2 class="h-lg" style="margin-top:14px">{E(t['faq'])}</h2></div></div>
     <div class="faq rv">{"".join(f'<details{" open" if i == 0 else ""}><summary>{E(q)}</summary><div><p>{E(a)}</p></div></details>' for i, (q, a) in enumerate(qa))}</div>
@@ -281,6 +288,8 @@ def sitemap(site):
     gm = lastmod(["tools/game_pages.py", "tools/listing"])
     rows = [f"  <url><loc>{site}{p}</loc><lastmod>{lastmod(s)}</lastmod></url>" for p, s in plain]
     rows[1:1] = [f"  <url><loc>{site}{v[1]}</loc><lastmod>{gm}</lastmod>{alt}\n  </url>" for v in LANGS.values()]
+    gd = lastmod(["tools/guides.py", "tools/game_data.json"])
+    rows += [f"  <url><loc>{site}{u}</loc><lastmod>{gd}</lastmod></url>" for u, _, _ in guides.links()]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(rows) + "\n</urlset>\n")
 
@@ -288,6 +297,7 @@ def sitemap(site):
 def llms(site):
     ko, en = listing("ko"), listing("en")
     qa = lambda k, i: "\n".join(f"- **{q}** {a or i}" for q, a in T[k]["q"])
+    guide = "\n".join(f"- [{n}]({site}{u})" + (f": {d}" if d else "") for u, n, d in guides.links())
     pages = "\n".join(f"- [{listing(v[0])[0]}]({site}{v[1]}): {v[5]}" for v in LANGS.values())
     return f"""# Kyeol (결)
 
@@ -313,6 +323,9 @@ def llms(site):
 
 ## Game pages by language
 {pages}
+
+## 공략과 도감 (Korean guides, written by the developer from game data)
+{guide}
 
 ## Other
 - [Studio home]({site}/): 결(Kyeol) 소개와 소식

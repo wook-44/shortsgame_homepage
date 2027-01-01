@@ -9,7 +9,7 @@ Anime pixel idle tower defense! Scout 50 magical girls & earn even while offline
 ## Full description (max 4,000)
 Magical Girl Is Broke is an anime pixel idle tower defense RPG. Collect 50 magical girls through gacha Scouts, deploy them on the board and the battle runs itself — your office keeps earning offline, even while the game is closed. A casual AFK game you can play with one hand.
 
-★ 80 Scouts as a welcome gift · 115 Pick-up Scout Tickets from check-ins and the starter journey ★
+★ 80 Scouts as a welcome gift · 115 Pick-up Scouts from check-ins and the starter journey ★
 ★ No forced ads · Funds keep piling up even while the game is closed ★
 
 10 years ago, the legendary magical girl Hanbyeol sealed away the night the sky split open.
@@ -19,9 +19,9 @@ Then the sky cracks open again, and a freelance sealing request arrives from the
 You're the Manager, running the office for a President who can't handle money.
 
 ■ A generous start
-· First login: 1,500 Gems + 60 Scout Tickets = 80 Scouts
+· First login: 1,500 Gems + 60 Scouts = 80 Scouts
 · Last day of the 7-day check-in: the limited outfit "Snowflake Coat"
-· Finish the 14-day starter journey for 100 Pick-up Scout Tickets — enough to reach a guaranteed Legend (100 Pick-up Scouts) for free
+· Finish the 14-day starter journey for 100 Pick-up Scouts — enough to reach a guaranteed Legend for free
 · Up to 23 free Scouts every day (3 from the free gift + 10 per ad reward × 2)
 
 ■ Funds that grow while you're away
